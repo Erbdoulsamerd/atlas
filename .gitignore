@@ -1,4 +1,5 @@
 .DS_Store
 Atlas.app/
+Atlas.dmg
 # 185 MB, over GitHub's limit for a file: it is attached to the "model-1" release, and build.sh fetches it
 Model/Pictures.mlmodelc/weights/weight.bin

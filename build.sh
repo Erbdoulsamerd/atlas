@@ -5,7 +5,7 @@ cd "${0:a:h}"
 # The recogniser's weights are too big for the repository, so they come from its "model-1" release the first time
 W=Model/Pictures.mlmodelc/weights/weight.bin; SUM=da086438b60ada3566f8c91bd8a632462f28d344186e7f60cb5abd223d2e99a8
 if [ ! -f $W ]; then
-  mkdir -p ${W:h}; gh release download model-1 --repo Erbdoulsamerd/atlas --pattern weight.bin --output $W.part
+  mkdir -p ${W:h}; curl -fL --progress-bar -o $W.part https://github.com/Erbdoulsamerd/atlas/releases/download/model-1/weight.bin
   echo "$SUM  $W.part" | shasum -a 256 -c - >/dev/null || { rm -f $W.part; echo "The model did not download correctly. Please try again."; exit 1; }
   mv $W.part $W
 fi
