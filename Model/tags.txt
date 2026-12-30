@@ -1,0 +1,53 @@
+Logo;-4.7|a logo on a plain background|a brand logo design|a wordmark logo
+T-shirt;-3.8|a t-shirt|a t-shirt mockup|a flat lay of a t-shirt
+Jersey;-3.0|a football jersey|a sports jersey with a number|a soccer shirt mockup
+Shorts;-4.2|a pair of shorts|athletic shorts mockup
+Hoodie;-3.6|a hoodie|a sweatshirt with a hood
+Dress;-3.4|a woman wearing a dress|a long dress
+Cap;-3.0|a baseball cap|a cap mockup
+Traditional cap;-0.8|a man wearing a traditional nigerian cap|an african kufi hat
+Headscarf;-3.6|a woman wearing a hijab|a woman wearing a headscarf
+Bag;-3.6|a tote bag|a handbag|a backpack
+Business card;-2.0|a business card|business card mockup
+Poster or flyer;-3.6|an event poster|a promotional poster design|a flyer with event details
+Social media post;-3.0|a social media post design|an instagram post template
+Billboard;-3.4|a billboard|an outdoor billboard mockup
+Roll-up banner;-3.0|a roll-up banner stand
+Packaging;-3.0|product packaging|a packaging mockup|a cardboard box package
+Bottle;-4.0|a bottle|a perfume bottle|a glass bottle product photo
+Stationery;-1.7|a letterhead|a stationery mockup
+Certificate;-2.7|a certificate|an award certificate
+ID card;-1.2|an id card|a passport or identity document
+Bank card;-1.6|a credit card|a bank card
+Colour palette;-3.6|a color palette with swatches
+Brand presentation;-2.6|a page from brand guidelines|a brand identity presentation slide
+Website;-3.0|a screenshot of a website|a website landing page
+App screen;-3.2|a mobile app screen|a mobile app user interface
+Design software;-2.5|a screenshot of design software|a screenshot of figma
+Chat;-0.6|a screenshot of a chat conversation|a whatsapp conversation screenshot
+Phone;-3.9|a smartphone|a phone mockup
+Invoice;-2.6|an invoice|a receipt
+Icon;-4.2|a simple icon|a flat icon|a user interface icon
+Pattern;-3.5|a seamless pattern|a repeating decorative pattern
+Gradient;-4.0|a smooth color gradient background
+Lettering;-3.3|typography lettering|the alphabet in a typeface
+Number;-3.3|a large number|a jersey number
+Signature;-3.4|a handwritten signature
+Illustration;-3.6|an illustration|a digital drawing of a person|a cartoon
+3D render;-3.6|a 3d render|a 3d rendered object
+Cartoon avatar;-3.0|a memoji avatar|a cartoon avatar face
+Emblem;-4.6|an emblem badge|a seal or crest
+Portrait;-4.6|a studio portrait of a person|a headshot
+Meeting;-4.5|people in a meeting|a conference or workshop
+Speaker;-4.0|a person speaking into a microphone|a person giving a speech
+Food;-5.2|food on a plate|a meal
+Building;-4.3|a building|architecture exterior
+Shop;-3.0|a storefront|a shop sign
+Room;-4.9|an interior of a room|interior design
+Van or truck;-4.2|a delivery van|a truck
+Magazine;-2.7|a magazine cover|a magazine page
+Ramadan and Eid;-3.5|a ramadan greeting|an eid mubarak greeting
+Birthday;-3.0|a happy birthday greeting
+Hiring;-2.0|a we are hiring job advert
+Football;-3.6|people playing football|a football match
+Basketball;-4.5|a basketball
